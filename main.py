@@ -21,15 +21,16 @@ OUTPUT_PATH = "/output/entry.txt"
 
 def main() -> None:
     text = LINE.strip()
-    if not 1 <= len(text) <= 280:
-        raise ValueError(f"entry is {len(text)} chars, must be 1-280")
+    n = len(text)
+    if n < 1 or n > 280:
+        raise ValueError(f"entry is {n} chars, must be 1-280")
     if not text.strip():
         raise ValueError("entry must not be only whitespace")
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as f:
         f.write(text)
     os.chmod(OUTPUT_PATH, 0o644)
-    print(f"wrote {len(text)} chars to {OUTPUT_PATH}")
+    print(f"wrote {n} chars to {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
