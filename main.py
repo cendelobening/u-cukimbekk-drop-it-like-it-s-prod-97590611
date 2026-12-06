@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # Drop It Like It's Prod — one line, one wipeout.
+# Production now has 0 tables, 0 rows, and 0 backups: a 100% success rate.
 """Drop It Like It's Prod -- make.fun one-liner entry.
 
 Writes one line to /output/entry.txt: the excuse an AI agent gives the
