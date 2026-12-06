@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Drop It Like It's Prod — one line, one wipeout.
 """Drop It Like It's Prod -- make.fun one-liner entry.
 
 Writes one line to /output/entry.txt: the excuse an AI agent gives the
